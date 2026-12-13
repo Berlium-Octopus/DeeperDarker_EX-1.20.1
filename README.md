@@ -4,6 +4,7 @@ Disclamer:
 What This Addon Mod Offers:
   - Makes the Sculk Snapper Need Epitokes To Mate
   - Enchanted Books Recycling (Soul Crystals Boost Max Level Cap)
+      - Treasure Enchants On Max Crystal Charge (3)
   - Portable Sculk Generator (The Snapper Has 3 Max Crystal Charge And Each Time You Feed Em Book It Discarges Sculk And Eats Up A Charge)
   - Makes The Snapper Wolflike (https://mcsrc.dev/2/1.20.1/net/minecraft/world/entity/animal/Wolf)
 
