@@ -12,10 +12,11 @@ Refrences:
   - https://github.com/CrimsonCrips/AlexsMobsInteraction (Mostly to learn mixin Usage)
 
 TODO:
+- Make A Config File Why Not?
 - Epitoke and Sculk Centipedes
     - Make the Centipedes Generate Epitokes When Mated
         - Only Generates Near Grime : They Get Mad And Attack If Not Near Grime
         - Baby Sculk Centipedes
         - Epitokes Are Yeetable And They Attack Mobs When Thrown
         - Does a Bow Like Anim also Zooms
-    - Mated from Soul Dust?
+        - Mated from Soul Dust?
