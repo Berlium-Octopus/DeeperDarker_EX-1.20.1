@@ -9,6 +9,7 @@ What This Addon Mod Offers:
 
 Refrences:
   - https://mcsrc.dev/2/1.20.1/
+  - https://github.com/KyaniteMods/DeeperAndDarker/blob/2d5a93082a5dd7931838826907ce902a8d55c09f/src/main/java/com/kyanite/deeperdarker/content/enchantments/CatalysisEnchantment.java#L14
   - https://github.com/AlexModGuy/AlexsCaves/blob/main/src/main/java/com/github/alexmodguy/alexscaves/server/entity/ai/AnimalBreedEggsGoal.java
   - https://github.com/AlexModGuy/AlexsCaves/blob/main/src/main/java/com/github/alexmodguy/alexscaves/server/entity/ai/AnimalLayEggGoal.java#L59
   - https://github.com/LeoMinecraftModding/eternal-starlight/blob/e5e69ccb113b574b7a5200fb3ad6bfdc3ac09d45/common/src/main/java/cn/leolezury/eternalstarlight/common/entity/living/monster/Stranghoul.java#L530
