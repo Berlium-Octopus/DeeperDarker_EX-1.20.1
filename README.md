@@ -1,0 +1,21 @@
+What This Addon Mod Offers:
+  - Makes the Sculk Snapper Need Epitokes To Mate
+  - Enchanted Books Recycling (Soul Crystals Boost Max Level Cap)
+  - Portable Sculk Generator (The Snapper Has 3 Max Crystal Charge And Each Time You Feed Em Book It Discarges Sculk And Eats Up A Charge)
+  - Makes The Snapper Wolflike (https://mcsrc.dev/2/1.20.1/net/minecraft/world/entity/animal/Wolf)
+
+Refrences:
+  - https://mcsrc.dev/2/1.20.1/
+  - https://github.com/AlexModGuy/AlexsCaves/blob/main/src/main/java/com/github/alexmodguy/alexscaves/server/entity/ai/AnimalBreedEggsGoal.java
+  - https://github.com/AlexModGuy/AlexsCaves/blob/main/src/main/java/com/github/alexmodguy/alexscaves/server/entity/ai/AnimalLayEggGoal.java#L59
+  - https://github.com/LeoMinecraftModding/eternal-starlight/blob/e5e69ccb113b574b7a5200fb3ad6bfdc3ac09d45/common/src/main/java/cn/leolezury/eternalstarlight/common/entity/living/monster/Stranghoul.java#L530
+  - https://github.com/CrimsonCrips/AlexsMobsInteraction (Mostly to learn mixin Usage)
+
+TODO:
+- Epitoke and Sculk Centipedes
+    - Make the Centipedes Generate Epitokes When Mated
+        - Only Generates Near Grime : They Get Mad And Attack If Not Near Grime
+        - Baby Sculk Centipedes
+        - Epitokes Are Yeetable And They Attack Mobs When Thrown
+        - Does a Bow Like Anim also Zooms
+    - Mated from Soul Dust?
