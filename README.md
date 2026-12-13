@@ -1,5 +1,8 @@
 Disclamer:
-  - I used Deepseek to help me debug problems, thats all.
+  - I used Deepseek to help me debug problems:
+     - Relating To Syncing Sculk Snapper's NBT
+     - Particles and SFXs not playing
+     - Fixing my abusive usage of isClientSide()
 
 What This Addon Mod Offers:
   - Makes the Sculk Snapper Need Epitokes To Mate
@@ -14,6 +17,7 @@ Refrences:
   - https://github.com/AlexModGuy/AlexsCaves/blob/main/src/main/java/com/github/alexmodguy/alexscaves/server/entity/ai/AnimalBreedEggsGoal.java
   - https://github.com/AlexModGuy/AlexsCaves/blob/main/src/main/java/com/github/alexmodguy/alexscaves/server/entity/ai/AnimalLayEggGoal.java#L59
   - https://github.com/LeoMinecraftModding/eternal-starlight/blob/e5e69ccb113b574b7a5200fb3ad6bfdc3ac09d45/common/src/main/java/cn/leolezury/eternalstarlight/common/entity/living/monster/Stranghoul.java#L530
+  - https://github.com/muxi114514/Defiled-Lands-Reforged/blob/main/common/src/main/java/lykrast/defiledlands/common/entity/passive/BookWyrmEntity.java#L57 (NBT Entity Data/Attempting To Create Presistent Entity Data)
   - https://github.com/CrimsonCrips/AlexsMobsInteraction (Mostly to learn mixin Usage)
 
 TODO:
