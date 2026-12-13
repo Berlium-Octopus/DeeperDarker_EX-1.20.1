@@ -1,3 +1,6 @@
+Disclamer:
+  - I used Deepseek to help me debug problems, thats all.
+
 What This Addon Mod Offers:
   - Makes the Sculk Snapper Need Epitokes To Mate
   - Enchanted Books Recycling (Soul Crystals Boost Max Level Cap)
