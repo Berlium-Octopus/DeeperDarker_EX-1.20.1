@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.berlium.deeperdarker_ex.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "deeperdarker_ex.refmap.json",
+  "mixins": [
+    "SculkCentipedeMixin",
+    "SculkSnapperMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixinextras": {
+    "minVersion": "0.5.4"
+  }
+}
