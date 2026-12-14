@@ -3,6 +3,8 @@ Disclamer:
      - Relating To Syncing Sculk Snapper's NBT
      - Particles and SFXs not playing
      - Fixing my abusive usage of isClientSide()
+     - InfestGoal's Beat Up Breeder
+     - The final Tick() parts of the infestation goal
 
 What This Addon Mod Offers:
   - Makes the Sculk Snapper Need Epitokes To Mate
