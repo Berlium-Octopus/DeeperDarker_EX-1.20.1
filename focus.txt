@@ -1,8 +1,10 @@
-TODO:
-- Epitoke and Sculk Centipedes
-    - Make the Centipedes Generate Epitokes When Mated
-        - Only Generates Near Grime : They Get Mad And Attack If Not Near Grime
-        - Baby Sculk Centipedes
-        - Epitokes Are Yeetable And They Attack Mobs When Thrown
-        - Does a Bow Like Anim also Zooms
-    - Mated from Soul Dust?
+TODO 1.0.1:
+- Make each biome have diffrent colored sculk entities
+- A Mechanical Minotour Fight simmilar to the Slider Gllomslate Clone
+- A new Void/End Biome With False Void That Laucnhes The Player In A Random Direction and makes em not take fall damage
+- An overworld biome simmilar to the Origin Biome from BOP
+- Beelike Entity that attacks players when nearly breaking a echo log
+- Crytsalized Amber Fix
+- Add Resonarium Upgrade Temp
+    - Lootable From The Portal Chest
+    - Lootable from the Shattered

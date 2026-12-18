@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "deeperdarker:sculk_tendrils",
+            "Properties": {
+              "age": "0"
+            }
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "deeperdarker:sculk_vines",
+            "Properties": {
+              "age": "0"
+            }
+          },
+          "weight": 3
+        }
+      ]
+    }
+  }
+}

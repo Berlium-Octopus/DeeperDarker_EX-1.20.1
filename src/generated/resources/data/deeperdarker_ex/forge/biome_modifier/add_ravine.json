@@ -1,0 +1,6 @@
+{
+  "type": "deeperdarker_ex:add_carvers",
+  "biomes": "#deeperdarker_ex:echoing_forest",
+  "carvers": "deeperdarker_ex:ravine",
+  "step": "air"
+}

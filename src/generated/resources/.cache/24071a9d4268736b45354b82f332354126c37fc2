@@ -1,0 +1,13 @@
+// 1.20.1	2026-12-18T23:53:16.72579	Tags for minecraft:block mod id deeperdarker_ex
+49aab69e0f21b5e8d79c1261d6f57706838d9ed4 data/deeperdarker/tags/blocks/gloomy_sculk_replaceable.json
+d37c3656f8296dd438d161beaf63637e4a76b6c7 data/deeperdarker/tags/blocks/glowing_vine_placeable.json
+d37c3656f8296dd438d161beaf63637e4a76b6c7 data/deeperdarker/tags/blocks/otherside_carver_replaceables.json
+d37c3656f8296dd438d161beaf63637e4a76b6c7 data/deeperdarker/tags/blocks/sculk_replaceables.json
+d37c3656f8296dd438d161beaf63637e4a76b6c7 data/deeperdarker/tags/blocks/sculk_stone_replaceables.json
+d37c3656f8296dd438d161beaf63637e4a76b6c7 data/deeperdarker/tags/blocks/sculk_vine_placeable.json
+d37c3656f8296dd438d161beaf63637e4a76b6c7 data/forge/tags/blocks/stone.json
+e299101e72ad52f5965c47de8ec47017f8e2b8fd data/minecraft/tags/blocks/flowers.json
+1496d23fa9efbc23d4693bda19a3ae992c471188 data/minecraft/tags/blocks/mineable/hoe.json
+d37c3656f8296dd438d161beaf63637e4a76b6c7 data/minecraft/tags/blocks/mineable/pickaxe.json
+e299101e72ad52f5965c47de8ec47017f8e2b8fd data/minecraft/tags/blocks/small_flowers.json
+960df1514077172e757df132f5c1524342406202 data/minecraft/tags/blocks/sword_efficient.json

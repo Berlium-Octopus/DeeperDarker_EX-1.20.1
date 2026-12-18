@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "hatch=0": { "model": "deeperdarker_ex:block/infested_sculk_grime_0" },
+    "hatch=1": { "model": "deeperdarker_ex:block/infested_sculk_grime_1" },
+    "hatch=2": { "model": "deeperdarker_ex:block/infested_sculk_grime_2" }
+  }
+}

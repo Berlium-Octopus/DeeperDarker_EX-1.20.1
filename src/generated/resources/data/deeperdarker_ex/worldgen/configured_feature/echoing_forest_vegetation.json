@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "deeperdarker_ex:cage_flower"
+          },
+          "weight": 3
+        },
+        {
+          "data": {
+            "Name": "deeperdarker_ex:spirograss"
+          },
+          "weight": 5
+        }
+      ]
+    }
+  }
+}

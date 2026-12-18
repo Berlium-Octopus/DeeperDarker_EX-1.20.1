@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 10234104,
+    "separation": 15,
+    "spacing": 25
+  },
+  "structures": [
+    {
+      "structure": "deeperdarker:blooming_ruined_portal",
+      "weight": 1
+    }
+  ]
+}

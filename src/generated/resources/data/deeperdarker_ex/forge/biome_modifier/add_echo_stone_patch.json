@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#deeperdarker_ex:echoing_forest",
+  "features": "deeperdarker_ex:echoing_forest_patch",
+  "step": "vegetal_decoration"
+}

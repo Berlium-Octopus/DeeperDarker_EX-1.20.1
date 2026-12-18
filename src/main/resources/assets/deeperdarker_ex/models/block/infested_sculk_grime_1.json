@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "deeperdarker_ex:block/infested_sculk_grime_1"
+  }
+}

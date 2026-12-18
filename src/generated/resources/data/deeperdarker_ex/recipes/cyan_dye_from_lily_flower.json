@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "deeperdarker:lily_flower"
+    }
+  ],
+  "result": {
+    "item": "minecraft:cyan_dye"
+  }
+}

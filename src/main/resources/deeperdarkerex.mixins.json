@@ -1,16 +1,21 @@
 {
   "required": true,
+  "minVersion": "0.8.5",
   "package": "com.berlium.deeperdarker_ex.mixins",
   "compatibilityLevel": "JAVA_17",
   "refmap": "deeperdarker_ex.refmap.json",
   "mixins": [
+    "EchoSaplingMixin",
     "SculkCentipedeMixin",
-    "SculkSnapperMixin"
+    "SculkSnapperMixin",
+    "SonorousStaffItemMixin",
+    "ZombieMixin"
   ],
   "injectors": {
     "defaultRequire": 1
   },
-  "mixinextras": {
-    "minVersion": "0.5.4"
-  }
+  "client": [
+    "AbstractZombieRendererMixin",
+    "BabyRendererMixin"
+  ]
 }
